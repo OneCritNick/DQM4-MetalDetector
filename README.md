@@ -2,7 +2,7 @@
 
 A metal detector for **DRAGON QUEST MONSTERS: The Withered World (PC)**. It shows, right under the minimap, how many
 **Metal Slimes**, **Liquid Metal Slimes** and **Metal King Slimes** are around you: the monster's little icon and a
-count for every kind that is there. No metal nearby, no display. Grab your shovel.
+count for every kind that is there. No metal nearby, no display.
 
 Requires **[Mod Hub](https://github.com/OneCritNick/DQM4-ModHub)** (its main download includes UE4SS v4.0.0).
 Please play offline while using mods.
