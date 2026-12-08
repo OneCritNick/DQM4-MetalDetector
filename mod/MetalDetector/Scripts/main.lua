@@ -27,6 +27,7 @@ local hud = require("md.hud")
 
 hub.register{
     protocol = 1, id = "MetalDetector", name = "Metal Detector", version = VERSION,
+    onlineSafe = true, -- a display only: keeps running online if Mod Hub's "Pause visual mods too" is off
     description = "Beep beep: shows how many metal slimes are around, under the minimap.",
     tabs = { "Display" },
     options = {
